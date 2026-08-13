@@ -1,664 +1,664 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://blackdiamond.cz/cs/</loc>
+    <loc>https://black-diamond.cz/cs/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/</loc>
+    <loc>https://black-diamond.cz/en/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/</loc>
+    <loc>https://black-diamond.cz/ru/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masaze/</loc>
+    <loc>https://black-diamond.cz/cs/masaze/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masaze/</loc>
+    <loc>https://black-diamond.cz/en/masaze/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masaze/</loc>
+    <loc>https://black-diamond.cz/ru/masaze/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/rozvrh/</loc>
+    <loc>https://black-diamond.cz/cs/rozvrh/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/rozvrh/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/rozvrh/</loc>
+    <loc>https://black-diamond.cz/en/rozvrh/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/rozvrh/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/rozvrh/</loc>
+    <loc>https://black-diamond.cz/ru/rozvrh/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/rozvrh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/rozvrh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/rozvrh/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/blog/</loc>
+    <loc>https://black-diamond.cz/cs/blog/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/blog/</loc>
+    <loc>https://black-diamond.cz/en/blog/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/blog/</loc>
+    <loc>https://black-diamond.cz/ru/blog/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/kontakty/</loc>
+    <loc>https://black-diamond.cz/cs/kontakty/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/kontakty/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/kontakty/</loc>
+    <loc>https://black-diamond.cz/en/kontakty/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/kontakty/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/kontakty/</loc>
+    <loc>https://black-diamond.cz/ru/kontakty/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/kontakty/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/kontakty/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/o-nas/</loc>
+    <loc>https://black-diamond.cz/cs/o-nas/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/o-nas/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/o-nas/</loc>
+    <loc>https://black-diamond.cz/en/o-nas/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/o-nas/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/o-nas/</loc>
+    <loc>https://black-diamond.cz/ru/o-nas/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/o-nas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/o-nas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/o-nas/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/pravidla-salonu/</loc>
+    <loc>https://black-diamond.cz/cs/pravidla-salonu/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/pravidla-salonu/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/pravidla-salonu/</loc>
+    <loc>https://black-diamond.cz/en/pravidla-salonu/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/pravidla-salonu/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/pravidla-salonu/</loc>
+    <loc>https://black-diamond.cz/ru/pravidla-salonu/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/pravidla-salonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/pravidla-salonu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/pravidla-salonu/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/soukromi/</loc>
+    <loc>https://black-diamond.cz/cs/soukromi/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/soukromi/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/soukromi/</loc>
+    <loc>https://black-diamond.cz/en/soukromi/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/soukromi/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/soukromi/</loc>
+    <loc>https://black-diamond.cz/ru/soukromi/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/soukromi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/soukromi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/soukromi/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/julia/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/julia/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/julia/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/julia/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/julia/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/julia/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/julia/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/julia/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/julia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/julia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/julia/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/diana/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/diana/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/diana/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/diana/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/diana/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/diana/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/diana/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/diana/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/diana/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/diana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/diana/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/laura/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/laura/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/laura/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/laura/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/laura/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/laura/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/laura/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/laura/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/laura/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/laura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/laura/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/vanessa/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/vanessa/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/vanessa/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/vanessa/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/vanessa/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/vanessa/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/vanessa/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/vanessa/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/vanessa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/vanessa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/vanessa/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/ella/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/ella/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/ella/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/ella/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/ella/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/ella/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/ella/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/ella/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/ella/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/ella/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/ella/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masazistky/mira/</loc>
+    <loc>https://black-diamond.cz/cs/masazistky/mira/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/mira/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masazistky/mira/</loc>
+    <loc>https://black-diamond.cz/en/masazistky/mira/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/mira/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masazistky/mira/</loc>
+    <loc>https://black-diamond.cz/ru/masazistky/mira/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masazistky/mira/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masazistky/mira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masazistky/mira/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masaze/klasicka-masaz/</loc>
+    <loc>https://black-diamond.cz/cs/masaze/klasicka-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/klasicka-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masaze/klasicka-masaz/</loc>
+    <loc>https://black-diamond.cz/en/masaze/klasicka-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/klasicka-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masaze/klasicka-masaz/</loc>
+    <loc>https://black-diamond.cz/ru/masaze/klasicka-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/klasicka-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/klasicka-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/klasicka-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/</loc>
+    <loc>https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masaze/cbd-relaxacni-masaz/</loc>
+    <loc>https://black-diamond.cz/en/masaze/cbd-relaxacni-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masaze/cbd-relaxacni-masaz/</loc>
+    <loc>https://black-diamond.cz/ru/masaze/cbd-relaxacni-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/cbd-relaxacni-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/cbd-relaxacni-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/cbd-relaxacni-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masaze/thajska-masaz/</loc>
+    <loc>https://black-diamond.cz/cs/masaze/thajska-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/thajska-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masaze/thajska-masaz/</loc>
+    <loc>https://black-diamond.cz/en/masaze/thajska-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/thajska-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masaze/thajska-masaz/</loc>
+    <loc>https://black-diamond.cz/ru/masaze/thajska-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/thajska-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/thajska-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/thajska-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/masaze/aromaterapie/</loc>
+    <loc>https://black-diamond.cz/cs/masaze/aromaterapie/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/aromaterapie/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/masaze/aromaterapie/</loc>
+    <loc>https://black-diamond.cz/en/masaze/aromaterapie/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/aromaterapie/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/masaze/aromaterapie/</loc>
+    <loc>https://black-diamond.cz/ru/masaze/aromaterapie/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/masaze/aromaterapie/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/masaze/aromaterapie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/masaze/aromaterapie/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/</loc>
+    <loc>https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/blog/koristi-masazu-pro-zdorovi/</loc>
+    <loc>https://black-diamond.cz/en/blog/koristi-masazu-pro-zdorovi/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/blog/koristi-masazu-pro-zdorovi/</loc>
+    <loc>https://black-diamond.cz/ru/blog/koristi-masazu-pro-zdorovi/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/koristi-masazu-pro-zdorovi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/koristi-masazu-pro-zdorovi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/koristi-masazu-pro-zdorovi/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/</loc>
+    <loc>https://black-diamond.cz/cs/blog/relaks-meditace-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/relaks-meditace-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/blog/relaks-meditace-masaz/</loc>
+    <loc>https://black-diamond.cz/en/blog/relaks-meditace-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/relaks-meditace-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/blog/relaks-meditace-masaz/</loc>
+    <loc>https://black-diamond.cz/ru/blog/relaks-meditace-masaz/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/relaks-meditace-masaz/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/relaks-meditace-masaz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/relaks-meditace-masaz/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/</loc>
+    <loc>https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/en/blog/spa-retreat-kompletni-pruvodce/</loc>
+    <loc>https://black-diamond.cz/en/blog/spa-retreat-kompletni-pruvodce/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
   </url>
   <url>
-    <loc>https://blackdiamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/</loc>
+    <loc>https://black-diamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/</loc>
     <lastmod>2026-06-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blackdiamond.cz/en/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blackdiamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackdiamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://black-diamond.cz/en/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://black-diamond.cz/ru/blog/spa-retreat-kompletni-pruvodce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/blog/spa-retreat-kompletni-pruvodce/"/>
   </url>
 </urlset>

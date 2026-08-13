@@ -36,7 +36,7 @@ class SiteSettings(models.Model):
     phone_rotation_hours = models.PositiveSmallIntegerField(
         _('Phone rotation interval (hours)'), default=2,
     )
-    email = models.EmailField(_('Contact email'), default='info@blackdiamond.cz')
+    email = models.EmailField(_('Contact email'), default='info@black-diamond.cz')
     address = models.CharField(
         _('Address (studio 1)'), max_length=200, default='Opletalova 1566/30, 110 00 Praha',
     )

@@ -1,3 +1,4 @@
+from django.conf import settings
 from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
 
@@ -11,6 +12,22 @@ class BaseI18nSitemap(Sitemap):
     alternates = True
     x_default = True
     languages = ('cs', 'en', 'ru')
+
+    def _urls(self, page, protocol, domain):
+        urls = super()._urls(page, protocol, domain)
+        # Django strips the default-language prefix from x-default URLs
+        # (e.g. /cs/masaze/ → /masaze/) because it assumes no prefix_default_language.
+        # This site uses prefix_default_language=True, so the unprefixed URL
+        # just 302-redirects — and Google ignores hreflang that points at redirects.
+        # Restore the /cs/ prefix so x-default points directly at the canonical CS page.
+        lang_code = settings.LANGUAGE_CODE  # 'cs'
+        base = f"{protocol}://{domain}/"
+        for url_info in urls:
+            for alt in url_info.get('alternates', []):
+                if alt['lang_code'] == 'x-default' and alt['location'].startswith(base):
+                    path = alt['location'][len(base):]
+                    alt['location'] = f"{base}{lang_code}/{path}"
+        return urls
 
 
 class StaticViewSitemap(BaseI18nSitemap):

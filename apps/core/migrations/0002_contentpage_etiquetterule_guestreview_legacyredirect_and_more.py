@@ -131,7 +131,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='sitesettings',
             name='email',
-            field=models.EmailField(default='info@blackdiamond.cz', max_length=254, verbose_name='Contact email'),
+            field=models.EmailField(default='info@black-diamond.cz', max_length=254, verbose_name='Contact email'),
         ),
         migrations.AddField(
             model_name='sitesettings',
