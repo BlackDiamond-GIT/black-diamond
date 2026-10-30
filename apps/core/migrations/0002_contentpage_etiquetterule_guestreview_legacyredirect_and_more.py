@@ -161,7 +161,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='sitesettings',
             name='location_phone_1',
-            field=models.CharField(default='+420 797 669 633', max_length=30, verbose_name='Phone (studio 1)'),
+            field=models.CharField(default='+420 607 365 598', max_length=30, verbose_name='Phone (studio 1)'),
         ),
         migrations.AddField(
             model_name='sitesettings',
@@ -196,7 +196,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='sitesettings',
             name='phone_primary',
-            field=models.CharField(default='+420 797 669 633', max_length=30, verbose_name='Primary phone'),
+            field=models.CharField(default='+420 607 365 598', max_length=30, verbose_name='Primary phone'),
         ),
         migrations.AddField(
             model_name='sitesettings',
@@ -216,7 +216,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='sitesettings',
             name='rotation_phone_1',
-            field=models.CharField(default='+420 797 669 633', max_length=30, verbose_name='Rotating phone 1'),
+            field=models.CharField(default='+420 607 365 598', max_length=30, verbose_name='Rotating phone 1'),
         ),
         migrations.AddField(
             model_name='sitesettings',
@@ -226,7 +226,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='sitesettings',
             name='rotation_phone_3',
-            field=models.CharField(default='+420 778 622 334', max_length=30, verbose_name='Rotating phone 3'),
+            field=models.CharField(default='+420 607 365 598', max_length=30, verbose_name='Rotating phone 3'),
         ),
         migrations.AddField(
             model_name='sitesettings',
@@ -251,7 +251,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='sitesettings',
             name='whatsapp_number',
-            field=models.CharField(default='420797669633', help_text='e.g. 420797669633 — used in wa.me/ links', max_length=20, verbose_name='WhatsApp number (no +, no spaces)'),
+            field=models.CharField(default='420607365598', help_text='e.g. 420607365598 — used in wa.me/ links', max_length=20, verbose_name='WhatsApp number (no +, no spaces)'),
         ),
         migrations.CreateModel(
             name='InteriorImage',

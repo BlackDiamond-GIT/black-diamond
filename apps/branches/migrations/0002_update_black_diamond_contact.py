@@ -7,7 +7,7 @@ def update_branch_contact(apps, schema_editor):
     Branch = apps.get_model('branches', 'Branch')
     Branch.objects.filter(name='Black Diamond').update(
         address='Opletalova 1566/30, 110 00 Praha',
-        phone='+420 778 622 334',
+        phone='+420 607 365 598',
     )
 
 

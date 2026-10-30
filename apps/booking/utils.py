@@ -6,7 +6,7 @@ import urllib.parse
 
 from django.utils.translation import get_language
 
-from apps.core.models import SiteSettings
+from apps.core.phone_constants import PHONE_MAIN_WA_DIGITS
 
 
 def build_whatsapp_url(
@@ -15,9 +15,12 @@ def build_whatsapp_url(
     duration: str = "",
     lang: str | None = None,
 ) -> str:
-    """Build wa.me URL with pre-filled booking message."""
-    settings = SiteSettings.get()
-    number = settings.get_active_whatsapp_number()
+    """Build wa.me URL with pre-filled booking message.
+
+    The WhatsApp target is always the MAIN number (hard-coded constant,
+    never from DB or hub API — owner's decision 2026-10-30).
+    """
+    number = PHONE_MAIN_WA_DIGITS
 
     if not lang:
         lang = get_language() or "cs"

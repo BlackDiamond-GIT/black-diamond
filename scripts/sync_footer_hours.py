@@ -88,7 +88,7 @@ def build_schedule_bar(hours: str) -> str:
       </svg>
       <span class="schedule__hours-text">{hours}</span>
       &nbsp;|&nbsp;
-      <a href="tel:+420778622334" style="color:var(--tiffany)">+420 778 622 334</a>
+      <a href="tel:+420607365598" style="color:var(--tiffany)">+420 607 365 598</a>
     </div>'''
 
 

@@ -4,9 +4,9 @@ from django.db import migrations
 
 
 REPLACEMENTS = (
-    ('+420 797 669 633', '+420 778 622 334'),
-    ('tel:+420797669633', 'tel:+420778622334'),
-    ('wa.me/420797669633', 'wa.me/420778622334'),
+    ('+420 607 365 598', '+420 607 365 598'),
+    ('tel:+420607365598', 'tel:+420607365598'),
+    ('wa.me/420607365598', 'wa.me/420607365598'),
     ('Opletalova 1566/30, 110 00 Nové Město', 'Opletalova 1566/30, 110 00 Praha'),
     ('Opletalova 1566/30, Nové Město', 'Opletalova 1566/30, Praha'),
 )

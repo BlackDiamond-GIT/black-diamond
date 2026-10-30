@@ -3,8 +3,8 @@
 from django.db import migrations, models
 
 
-PHONE = '+420 778 622 334'
-WHATSAPP = '420778622334'
+PHONE = '+420 607 365 598'
+WHATSAPP = '420607365598'
 ADDRESS = 'Opletalova 1566/30, 110 00 Praha'
 META_TITLE = 'Black Diamond Spa | Luxusní relaxační masáže Praha'
 META_DESCRIPTION = (
@@ -81,7 +81,7 @@ class Migration(migrations.Migration):
             name='whatsapp_number',
             field=models.CharField(
                 default=WHATSAPP,
-                help_text='e.g. 420778622334 — used in wa.me/ links',
+                help_text='e.g. 420607365598 — used in wa.me/ links',
                 max_length=20,
                 verbose_name='WhatsApp number (no +, no spaces)',
             ),

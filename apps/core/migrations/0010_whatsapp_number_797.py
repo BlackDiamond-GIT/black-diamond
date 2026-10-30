@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Sjednotit všechna telefonní/WhatsApp čísla na +420 797 669 633 + odkaz na mapu.
+"""Sjednotit všechna telefonní/WhatsApp čísla na +420 607 365 598 + odkaz na mapu.
 
 Rotace telefonů (rotation_phone_1/2/3) napájela WhatsApp přes get_active_whatsapp_number,
 takže wa.me odkazy cyklovaly přes 797/777/778. Nastavíme všechny na jediné číslo.
@@ -7,8 +7,8 @@ Model default byl změněn, ale existující produkční řádek si držel star�
 """
 from django.db import migrations
 
-PHONE = '+420 797 669 633'
-WA = '420797669633'
+PHONE = '+420 607 365 598'
+WA = '420607365598'
 MAPS_URL = (
     'https://www.google.com/maps/place/Black+Diamond+-+massage+saloon+%26+private+tantric+club/'
     '@50.082366,14.4315265,17z/data=!3m1!4b1!4m6!3m5!1s0x470b95f3d3849a1f:0xa55ddc497485ffc6'
