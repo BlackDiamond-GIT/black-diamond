@@ -22,17 +22,17 @@ from .phone_rotation import (
 class SiteSettings(models.Model):
     """Singleton model for site-wide settings editable in admin."""
 
-    phone_primary = models.CharField(_('Primary phone'), max_length=30, default='+420 778 622 334')
+    phone_primary = models.CharField(_('Primary phone'), max_length=30, default='+420 607 365 598')
     phone_secondary = models.CharField(_('Secondary phone'), max_length=30, blank=True)
     whatsapp_number = models.CharField(
         _('WhatsApp number (no +, no spaces)'),
         max_length=20,
-        default='420778622334',
-        help_text=_('e.g. 420778622334 — used in wa.me/ links'),
+        default='420607365598',
+        help_text=_('e.g. 420607365598 — used in wa.me/ links (always MAIN number)'),
     )
-    rotation_phone_1 = models.CharField(_('Rotating phone 1'), max_length=30, default='+420 778 622 334')
-    rotation_phone_2 = models.CharField(_('Rotating phone 2'), max_length=30, default='+420 778 622 334')
-    rotation_phone_3 = models.CharField(_('Rotating phone 3'), max_length=30, default='+420 778 622 334')
+    rotation_phone_1 = models.CharField(_('Rotating phone 1'), max_length=30, default='+420 607 365 598')
+    rotation_phone_2 = models.CharField(_('Rotating phone 2'), max_length=30, default='+420 607 365 598')
+    rotation_phone_3 = models.CharField(_('Rotating phone 3'), max_length=30, default='+420 607 365 598')
     phone_rotation_hours = models.PositiveSmallIntegerField(
         _('Phone rotation interval (hours)'), default=2,
     )
@@ -40,7 +40,7 @@ class SiteSettings(models.Model):
     address = models.CharField(
         _('Address (studio 1)'), max_length=200, default='Opletalova 1566/30, 110 00 Praha',
     )
-    location_phone_1 = models.CharField(_('Phone (studio 1)'), max_length=30, default='+420 778 622 334')
+    location_phone_1 = models.CharField(_('Phone (studio 1)'), max_length=30, default='+420 607 365 598')
     map_url = models.URLField(_('Map URL (studio 1)'), max_length=500, blank=True)
     maps_embed_url = models.TextField(_('Google Maps embed URL (studio 1)'), blank=True)
     address_2 = models.CharField(_('Address (studio 2)'), max_length=200, blank=True)

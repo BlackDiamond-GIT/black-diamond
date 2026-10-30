@@ -123,7 +123,7 @@ CONTACT_RECIPIENT_EMAIL = env('CONTACT_RECIPIENT_EMAIL', default='info@black-dia
 
 SITE_NAME = 'Black Diamond Spa'
 SITE_URL = 'https://black-diamond.cz'
-SITE_PHONE = '+420 778 622 334'
+SITE_PHONE = '+420 607 365 598'
 SITE_EMAIL = 'info@black-diamond.cz'
 SITE_ADDRESS = 'Opletalova 1566/30, 110 00 Praha'
 SITE_MAPS_EMBED_URL = (

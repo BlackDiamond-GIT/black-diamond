@@ -1,13 +1,18 @@
+import os
 import re
 from html import unescape
+from pathlib import Path
 
 from django.test import TestCase
 from django.utils.html import strip_tags
 
 from apps.core.management.commands.seed_site import _rewrite_retired_service_links
 from apps.core.models import SiteSettings
+from apps.core.phone_constants import ALLOWED_NUMBERS, PHONE_MAIN_DISPLAY, PHONE_MAIN_WA_DIGITS
 from apps.core.seed_data_services import SERVICES
 from apps.services.models import Service
+
+_REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class PublicCompanyDetailsTests(TestCase):
@@ -15,9 +20,9 @@ class PublicCompanyDetailsTests(TestCase):
         site = SiteSettings.load()
 
         self.assertEqual(site.address, 'Opletalova 1566/30, 110 00 Praha')
-        self.assertEqual(site.phone_primary, '+420 778 622 334')
-        self.assertEqual(site.whatsapp_number, '420778622334')
-        self.assertEqual(site.get_rotation_phones(), ['+420 778 622 334'] * 3)
+        self.assertEqual(site.phone_primary, '+420 607 365 598')
+        self.assertEqual(site.whatsapp_number, '420607365598')
+        self.assertEqual(site.get_rotation_phones(), ['+420 607 365 598'] * 3)
 
     def test_homepage_has_requested_seo_and_legal_disclaimer(self):
         response = self.client.get('/cs/')
@@ -61,7 +66,7 @@ class PublicCompanyDetailsTests(TestCase):
             self.assertContains(response, '23481412')
             self.assertContains(response, 'Chvalská 718/10, Hloubětín, 198 00 Praha 9')
         self.assertContains(contact, 'Opletalova 1566/30')
-        self.assertContains(contact, '+420 778 622 334')
+        self.assertContains(contact, '+420 607 365 598')
 
     def test_seed_has_requested_localized_service_summaries(self):
         by_slug = {service['slug']: service for service in SERVICES}
@@ -184,3 +189,64 @@ class PublicRoutingAndSeoTests(TestCase):
             '<link rel="alternate" hreflang="x-default" href="https://black-diamond.cz/cs/kontakty/">',
             html=True,
         )
+
+
+class PhoneLockdownGuardTests(TestCase):
+    """Guard: fail if any non-allowed Czech mobile number appears in templates or code.
+
+    Only 420607365598 / 420797669633 / 420778622334 are permitted.
+    Owner's decision 2026-10-30.
+    """
+
+    # Pattern catches Czech mobiles in any format (compact digits or spaced display).
+    _PHONE_RE = re.compile(
+        r'(?:420|(?:\+420\s?))\s*([67]\d{2})\s*(\d{3})\s*(\d{3})'
+    )
+    # Directories to scan (relative to repo root).
+    _SCAN_DIRS = ('templates', 'assets/js', 'partials')
+    # Extensions to scan.
+    _EXTENSIONS = {'.html', '.js', '.css'}
+
+    def _extract_digits(self, match: re.Match) -> str:
+        return '420' + match.group(1) + match.group(2) + match.group(3)
+
+    def _scan_file(self, path: Path) -> list[str]:
+        violations = []
+        try:
+            content = path.read_text(encoding='utf-8')
+        except (UnicodeDecodeError, PermissionError):
+            return violations
+        for m in self._PHONE_RE.finditer(content):
+            digits = self._extract_digits(m)
+            if digits not in ALLOWED_NUMBERS:
+                violations.append(f'{path.relative_to(_REPO_ROOT)}:{m.group(0).strip()!r}')
+        return violations
+
+    def test_no_disallowed_phones_in_templates_and_js(self):
+        violations = []
+        for subdir in self._SCAN_DIRS:
+            scan_path = _REPO_ROOT / subdir
+            if not scan_path.exists():
+                continue
+            for root, dirs, files in os.walk(scan_path):
+                dirs[:] = [d for d in dirs if not d.startswith('.')]
+                for fname in files:
+                    if Path(fname).suffix in self._EXTENSIONS:
+                        violations.extend(self._scan_file(Path(root) / fname))
+        if violations:
+            self.fail(
+                'Non-allowed phone numbers found in templates/JS:\n  '
+                + '\n  '.join(violations)
+            )
+
+    def test_context_phone_is_main(self):
+        for lang in ('cs', 'en', 'ru'):
+            response = self.client.get(f'/{lang}/')
+            self.assertContains(response, PHONE_MAIN_DISPLAY)
+
+    def test_whatsapp_redirect_targets_main(self):
+        # The booking/out endpoint may have a language prefix applied by middleware.
+        # Follow the first redirect (lang prefix) then check the wa.me location.
+        response = self.client.get('/cs/booking/out/?placement=test', follow=False)
+        location = response.get('Location', '')
+        self.assertIn(PHONE_MAIN_WA_DIGITS, location, msg='WA redirect must use MAIN number')

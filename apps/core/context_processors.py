@@ -5,7 +5,7 @@ from django.utils.translation import get_language
 
 from .models import SiteSettings
 from .opening_hours import DEFAULT_HOURS, get_opening_hours_display
-from .phone_rotation import format_tel_href
+from .phone_constants import PHONE_MAIN_DISPLAY, PHONE_MAIN_TEL, PHONE_MAIN_WA_URL
 from .pricing import CurrencySettings
 
 
@@ -35,8 +35,10 @@ def site_settings(request):
     base = {
         'SITE_NAME': settings.SITE_NAME,
         'SITE_URL': settings.SITE_URL,
-        'SITE_PHONE': settings.SITE_PHONE,
-        'SITE_PHONE_TEL': format_tel_href(settings.SITE_PHONE),
+        # Phone values are ALWAYS the hardcoded constant — never from DB/hub.
+        'SITE_PHONE': PHONE_MAIN_DISPLAY,
+        'SITE_PHONE_TEL': PHONE_MAIN_TEL,
+        'SITE_WHATSAPP_URL': PHONE_MAIN_WA_URL,
         'SITE_EMAIL': settings.SITE_EMAIL,
         'PAGE_LANG': lang,
         'SITE_OPENING_HOURS': DEFAULT_HOURS.get(lang, DEFAULT_HOURS['cs']),
@@ -55,8 +57,10 @@ def site_settings(request):
             'SITE_ADDRESS_LOCALITY': 'Praha',
             'SITE_ADDRESS_COUNTRY': 'CZ',
             'SITE_ADDRESS': site.address or site.full_address,
-            'SITE_PHONE': site.get_active_phone_display(),
-            'SITE_PHONE_TEL': site.get_active_phone_tel(),
+            # Phone values locked to constants — DB values deliberately ignored.
+            'SITE_PHONE': PHONE_MAIN_DISPLAY,
+            'SITE_PHONE_TEL': PHONE_MAIN_TEL,
+            'SITE_WHATSAPP_URL': PHONE_MAIN_WA_URL,
             'SITE_MAPS_URL': site.map_url or getattr(
                 settings,
                 'SITE_MAPS_URL',
