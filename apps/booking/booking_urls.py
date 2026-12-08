@@ -14,8 +14,13 @@ def build_booking_out_url(
     service_slug: str = "",
     duration: str = "",
     page: str = "",
+    studio: str = "",
 ) -> str:
-    """Return /booking/out/?placement=… for server-side click logging."""
+    """Return /booking/out/?placement=…&studio=opletalova|soukenicka for server-side click logging.
+
+    studio='opletalova' → Opletalova, studio='soukenicka' → Soukenická.
+    When studio is omitted, the view defaults to 'opletalova'.
+    """
     params: dict[str, str] = {"placement": placement}
     if therapist_slug:
         params["therapist"] = therapist_slug
@@ -25,6 +30,8 @@ def build_booking_out_url(
         params["duration"] = duration
     if page:
         params["page"] = page[:200]
+    if studio:
+        params["studio"] = studio
     query = urllib.parse.urlencode(params)
     return f"{reverse('booking:booking_out')}?{query}"
 

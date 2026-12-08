@@ -6,7 +6,7 @@ import urllib.parse
 
 from django.utils.translation import get_language
 
-from apps.core.phone_constants import PHONE_MAIN_WA_DIGITS
+from apps.core.phone_constants import PHONE_A_WA_DIGITS, PHONE_B_WA_DIGITS
 
 
 def build_whatsapp_url(
@@ -14,13 +14,20 @@ def build_whatsapp_url(
     service_name: str = "",
     duration: str = "",
     lang: str | None = None,
+    studio: str = "opletalova",
 ) -> str:
     """Build wa.me URL with pre-filled booking message.
 
-    The WhatsApp target is always the MAIN number (hard-coded constant,
-    never from DB or hub API — owner's decision 2026-10-30).
+    Both studios are valid WhatsApp targets (owner's decision 2026-12-08).
+    studio='opletalova' → Opletalova (+420 797 669 633)
+    studio='soukenicka' → Soukenická (+420 778 622 334)
+    When studio is unrecognised, falls back to Opletalova.
     """
-    number = PHONE_MAIN_WA_DIGITS
+    # Pick the number for the requested studio; fall back to Opletalova.
+    if studio == "soukenicka":
+        number = PHONE_B_WA_DIGITS
+    else:
+        number = PHONE_A_WA_DIGITS
 
     if not lang:
         lang = get_language() or "cs"

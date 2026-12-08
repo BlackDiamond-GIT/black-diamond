@@ -659,6 +659,9 @@ msgstr "Ваши права"
 msgid "Vlastnosti"
 msgstr "Характеристики"
 
+msgid "Vyberte studio"
+msgstr "Выберите студию"
+
 msgid "Volno"
 msgstr "Выходной"
 

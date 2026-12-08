@@ -27,6 +27,7 @@ def _booking_out_response(
     therapist_slug: str = '',
     service_slug: str = '',
     duration_raw: str = '',
+    studio: str = 'opletalova',
 ) -> HttpResponseRedirect:
     lang = get_language() or 'cs'
 
@@ -57,6 +58,7 @@ def _booking_out_response(
         service_name=service_name,
         duration=duration_raw,
         lang=lang,
+        studio=studio,
     )
     return HttpResponseRedirect(url)
 
@@ -68,6 +70,7 @@ def booking_out(request: HttpRequest) -> HttpResponseRedirect:
         therapist_slug=(request.GET.get('therapist') or '').strip(),
         service_slug=(request.GET.get('service') or '').strip(),
         duration_raw=request.GET.get('duration', ''),
+        studio=(request.GET.get('studio') or 'opletalova').strip().lower(),
     )
 
 
@@ -78,6 +81,7 @@ def whatsapp_redirect(request: HttpRequest, slug: str | None = None) -> HttpResp
         therapist_slug=(slug or '').strip(),
         service_slug=(request.GET.get('service') or '').strip(),
         duration_raw=request.GET.get('duration', ''),
+        studio=(request.GET.get('studio') or 'opletalova').strip().lower(),
     )
 
 
@@ -88,4 +92,5 @@ def whatsapp_general(request: HttpRequest) -> HttpResponseRedirect:
         therapist_slug=(request.GET.get('therapist') or '').strip(),
         service_slug=(request.GET.get('service') or '').strip(),
         duration_raw=request.GET.get('duration', ''),
+        studio=(request.GET.get('studio') or 'opletalova').strip().lower(),
     )

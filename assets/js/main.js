@@ -321,4 +321,24 @@
     });
   }
 
+  // ── Studio chooser (details-based) ────────────────────────────────────────
+  // Esc closes any open chooser and returns focus to its summary trigger.
+  // A click outside an open chooser also closes it.
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.studio-chooser[open]').forEach(function (d) {
+      d.removeAttribute('open');
+      var summary = d.querySelector('summary');
+      if (summary) summary.focus();
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.studio-chooser[open]').forEach(function (d) {
+      if (!d.contains(e.target)) {
+        d.removeAttribute('open');
+      }
+    });
+  });
+
 })();

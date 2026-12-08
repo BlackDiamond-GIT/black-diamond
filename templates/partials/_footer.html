@@ -26,7 +26,16 @@
             <svg class="footer__nap-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.14a16 16 0 006 6l1.5-1.5a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
             </svg>
-            <a href="{{ SITE_PHONE_TEL }}" itemprop="telephone">{{ SITE_PHONE }}</a>
+            <ul class="phone-list">
+              <li class="phone-list__item">
+                <span class="phone-list__label">{{ SITE_PHONE_A_LABEL }}</span>
+                <a href="{{ SITE_PHONE_A_TEL }}" class="phone-list__link" itemprop="telephone">{{ SITE_PHONE_A }}</a>
+              </li>
+              <li class="phone-list__item">
+                <span class="phone-list__label">{{ SITE_PHONE_B_LABEL }}</span>
+                <a href="{{ SITE_PHONE_B_TEL }}" class="phone-list__link" itemprop="telephone">{{ SITE_PHONE_B }}</a>
+              </li>
+            </ul>
           </div>
           <div class="footer__nap-item">
             <svg class="footer__nap-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">

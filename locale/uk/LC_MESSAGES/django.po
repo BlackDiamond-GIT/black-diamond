@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: Black Diamond Admin\n"
@@ -1114,3 +1114,6 @@ msgstr "Статті"
 
 msgid "Тривалість у хвилинах"
 msgstr "Тривалість у хвилинах"
+
+msgid "Vyberte studio"
+msgstr "Оберіть студію"
