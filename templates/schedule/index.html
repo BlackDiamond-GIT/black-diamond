@@ -24,13 +24,16 @@
     </svg>
     <span class="schedule__hours-text">{{ opening_hours_text }}</span>
     &nbsp;|&nbsp;
-    <a href="tel:{{ SITE_PHONE|cut:' ' }}" class="schedule__hours-phone">{{ SITE_PHONE }}</a>
+    <a href="{{ SITE_PHONE_A_TEL }}" class="schedule__hours-phone">{{ SITE_PHONE_A_LABEL }} {{ SITE_PHONE_A }}</a>
+    &nbsp;/&nbsp;
+    <a href="{{ SITE_PHONE_B_TEL }}" class="schedule__hours-phone">{{ SITE_PHONE_B_LABEL }} {{ SITE_PHONE_B }}</a>
   </div>
 
   <div class="glass schedule-cta">
     <p class="schedule-cta__text">{% trans "Nenašli jste vhodný termín? Kontaktujte nás přímo." %}</p>
     <div class="schedule-cta__actions">
-      <a href="tel:{{ SITE_PHONE|cut:' ' }}" class="btn btn--primary btn--lg">{{ SITE_PHONE }}</a>
+      <a href="{{ SITE_PHONE_A_TEL }}" class="btn btn--primary btn--lg">{{ SITE_PHONE_A_LABEL }} {{ SITE_PHONE_A }}</a>
+      <a href="{{ SITE_PHONE_B_TEL }}" class="btn btn--primary btn--lg">{{ SITE_PHONE_B_LABEL }} {{ SITE_PHONE_B }}</a>
       <a href="{% url 'pages:contact' %}" class="btn btn--secondary btn--lg">{% trans "Napsat zprávu" %}</a>
     </div>
   </div>

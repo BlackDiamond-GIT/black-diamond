@@ -10,12 +10,6 @@
   const DAYS_EN = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
   const DAYS_RU = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
 
-  const OPENING_HOURS = {
-    cs: 'Denně od 9:00 do 5:00 ráno',
-    en: 'Daily from 9 AM to 5 AM',
-    ru: 'Ежедневно с 9:00 до 5:00 утра',
-  };
-
   const THERAPISTS = [
     { id: 1, slug: 'julia',   name: 'Julia',   services: { cs: ['Klasická masáž', 'Relax masáž', 'Hlubokotkaninní masáž'], en: ['Classic massage', 'Relax massage', 'Deep tissue massage'], ru: ['Классический массаж', 'Релакс массаж', 'Глубокотканный массаж'] } },
     { id: 2, slug: 'diana',   name: 'Diana',   services: { cs: ['Hlubokotkaninní masáž', 'Aromamasáž'], en: ['Deep tissue massage', 'Aroma massage'], ru: ['Глубокотканный массаж', 'Аромамассаж'] } },
@@ -75,20 +69,6 @@
   const langPrefix = '/' + lang + '/';
   const slotsTarget = scheduleEl.querySelector('[data-schedule-slots]');
   if (!slotsTarget) return;
-
-  const hoursText = OPENING_HOURS[lang] || OPENING_HOURS.cs;
-  const hoursBar = document.querySelector('.schedule__hours-bar');
-  if (hoursBar) {
-    hoursBar.innerHTML = `
-      <svg class="schedule__hours-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <circle cx="12" cy="12" r="10"/>
-        <polyline points="12 6 12 12 16 14"/>
-      </svg>
-      <span class="schedule__hours-text">${hoursText}</span>
-      &nbsp;|&nbsp;
-      <a href="tel:+420607365598" style="color:var(--tiffany)">+420 607 365 598</a>
-    `;
-  }
 
   let activeDay = new Date().getDay();
   activeDay = activeDay === 0 ? 6 : activeDay - 1;

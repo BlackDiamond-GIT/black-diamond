@@ -1,0 +1,29 @@
+{% load i18n booking_tags %}
+{# Studio chooser for WhatsApp buttons.
+   Usage: {% include "partials/_studio_chooser_wa.html" with placement="hero" btn_class="btn--primary btn--lg" btn_label=home.hero_cta1 %}
+   placement  — tracking placement string (required)
+   btn_class  — CSS classes for the summary button (default: btn btn--primary)
+   btn_label  — text shown on the trigger button
+   shimmer    — if truthy, adds shimmer class
+#}
+{% booking_out_url_a placement as url_a %}
+{% booking_out_url_b placement as url_b %}
+<details class="studio-chooser{% if shimmer %} studio-chooser--shimmer{% endif %}">
+  <summary class="btn {{ btn_class|default:'btn--primary' }} studio-chooser__trigger"
+           role="button"
+           aria-haspopup="listbox"
+           aria-label="{{ btn_label }} — {% trans 'Vyberte studio' %}">
+    {{ btn_label }}
+  </summary>
+  <div class="studio-chooser__panel" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
+    <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
+    <a href="{{ url_a }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
+      <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
+      <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
+    </a>
+    <a href="{{ url_b }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
+      <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
+      <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
+    </a>
+  </div>
+</details>

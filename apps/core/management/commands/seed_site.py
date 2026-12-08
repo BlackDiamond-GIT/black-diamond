@@ -78,11 +78,9 @@ def _read_blog(lang: str, slug: str) -> dict[str, str]:
     if not path.is_file():
         return {'title': '', 'meta_description': '', 'body': ''}
     text = path.read_text(encoding='utf-8')
+    # The source HTML carries only the two studio numbers (rewritten 2026-12-08).
     text = _rewrite_retired_service_links(
-        text.replace('+420 607 365 598', '+420 607 365 598')
-        .replace('tel:+420607365598', 'tel:+420607365598')
-        .replace('wa.me/420607365598', 'wa.me/420607365598')
-        .replace(
+        text.replace(
             'Opletalova 1566/30, 110 00 Nové Město',
             'Opletalova 1566/30, 110 00 Praha',
         )

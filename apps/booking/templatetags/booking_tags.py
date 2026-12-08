@@ -5,6 +5,9 @@ from __future__ import annotations
 from django import template
 
 from apps.booking.booking_urls import build_booking_out_url, build_reservation_url
+from apps.core.phone_constants import (
+    PHONE_A_DISPLAY, PHONE_A_LABEL, PHONE_B_DISPLAY, PHONE_B_LABEL,
+)
 
 register = template.Library()
 
@@ -62,3 +65,23 @@ def whatsapp_url(context: dict, placement: str = "unknown") -> str:
 @register.simple_tag(takes_context=True)
 def reservation_link(context: dict, placement: str) -> str:
     return build_reservation_url(placement=placement, page=_page_from_context(context))
+
+
+@register.simple_tag(takes_context=True)
+def booking_out_url_a(context: dict, placement: str = "unknown") -> str:
+    """Return booking_out URL pre-set to Opletalova studio."""
+    return build_booking_out_url(
+        placement=placement,
+        page=_page_from_context(context),
+        studio="opletalova",
+    )
+
+
+@register.simple_tag(takes_context=True)
+def booking_out_url_b(context: dict, placement: str = "unknown") -> str:
+    """Return booking_out URL pre-set to Soukenická studio."""
+    return build_booking_out_url(
+        placement=placement,
+        page=_page_from_context(context),
+        studio="soukenicka",
+    )

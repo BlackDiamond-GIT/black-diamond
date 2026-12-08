@@ -1,0 +1,193 @@
+/* ─── Studio Chooser ──────────────────────────────────────────────────────────
+   A <details>-based dropdown that lets visitors pick Opletalova or Soukenická
+   before being sent to WhatsApp or a tel: link. Works without JavaScript.
+   ──────────────────────────────────────────────────────────────────────────── */
+
+.studio-chooser {
+  position: relative;
+  display: inline-block;
+}
+
+/* The <summary> acts as the visible button */
+.studio-chooser__trigger {
+  list-style: none;         /* hide default triangle marker */
+  cursor: pointer;
+  user-select: none;
+}
+.studio-chooser__trigger::-webkit-details-marker { display: none; }
+
+/* Drop-down panel — hidden by default; author display:flex would override UA
+   display:none on closed <details>, so we set it explicitly here. */
+details:not([open]) .studio-chooser__panel {
+  display: none;
+}
+
+.studio-chooser__panel {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  transform: translateX(-50%);
+  z-index: 200;
+  min-width: 260px;
+  background: var(--bg-secondary, #2a2e35);
+  border: 1px solid var(--tiffany-glow, rgba(10,186,181,0.25));
+  border-radius: var(--radius-lg, 12px);
+  padding: 12px 8px 8px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.studio-chooser__heading {
+  font-size: var(--fs-xs, 0.75rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted, #8A8682);
+  margin: 0 4px 4px;
+}
+
+.studio-chooser__option {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md, 8px);
+  background: var(--bg-primary, #1a1d21);
+  color: var(--text-primary, #F5F0EB);
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+  border: 1px solid transparent;
+}
+.studio-chooser__option:hover,
+.studio-chooser__option:focus-visible {
+  background: var(--tiffany-glow, rgba(10,186,181,0.15));
+  border-color: var(--tiffany, #0ABAB5);
+  color: var(--tiffany-light, #81D8D0);
+  outline: none;
+}
+
+.studio-chooser__label {
+  font-size: var(--fs-sm, 0.875rem);
+  font-weight: 600;
+  color: var(--tiffany, #0ABAB5);
+}
+
+.studio-chooser__number {
+  font-size: var(--fs-base, 1rem);
+}
+
+/* Shimmer variant — passes through to the summary trigger */
+.studio-chooser--shimmer .studio-chooser__trigger {
+  /* shimmer animation already defined globally in base.css or tokens */
+}
+
+/* Mobile: anchor panel to viewport width */
+@media (max-width: 480px) {
+  .studio-chooser {
+    display: block;    /* block so button spans full width of container */
+  }
+  .studio-chooser__trigger {
+    width: 100%;
+    text-align: center;
+  }
+  .studio-chooser__panel {
+    left: 0;
+    right: auto;
+    transform: none;
+    min-width: max(100%, 240px);
+  }
+}
+
+/* Street names and numbers never break across lines. */
+.studio-chooser__heading,
+.studio-chooser__label,
+.studio-chooser__number {
+  white-space: nowrap;
+}
+
+/* An open chooser paints above the sections that follow it. */
+.studio-chooser[open] {
+  z-index: 300;
+}
+[data-reveal]:has(.studio-chooser[open]) {
+  position: relative;
+  z-index: 300;
+}
+
+/* Price table: its wrapper scrolls sideways and would clip a dropdown, so the
+   panel opens in normal flow and pushes the row down. */
+.price-table__action .studio-chooser__panel {
+  position: static;
+  transform: none;
+  margin-top: 8px;
+  min-width: 240px;
+}
+
+/* WhatsApp icon in the nav bar: the panel hangs from the icon's right edge. */
+.nav__wa-chooser .studio-chooser__panel {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+
+/* Phone width: the nav icon and the bottom-bar button are too narrow to carry
+   the panel, so it takes the width of the bar itself (both bars are fixed). */
+@media (max-width: 600px) {
+  .nav__wa-chooser,
+  .mob-bar__chooser {
+    position: static;
+  }
+  .nav__wa-chooser .studio-chooser__panel,
+  .mob-bar__chooser .studio-chooser__panel {
+    left: 12px;
+    right: 12px;
+    transform: none;
+    min-width: 0;
+  }
+  /* Service detail: the chooser sits at the right end of a button row; the
+     panel hangs from the row so it stays on screen when the row wraps. */
+  .service-detail__links {
+    position: relative;
+  }
+  .service-detail__links .studio-chooser {
+    position: static;
+  }
+  .service-detail__links .studio-chooser__panel {
+    left: 0;
+  }
+}
+
+/* Panel opens upward (for mob-bar at the bottom of screen) */
+.studio-chooser__panel--up {
+  top: auto;
+  bottom: calc(100% + 8px);
+}
+
+/* Inline phone list (footer, contact) — no dropdown, just two lines */
+.phone-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.phone-list__item {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.phone-list__label {
+  font-size: var(--fs-sm, 0.875rem);
+  color: var(--text-muted, #8A8682);
+  min-width: 90px;
+}
+.phone-list__link {
+  color: inherit;
+  text-decoration: none;
+}
+.phone-list__link:hover {
+  color: var(--tiffany, #0ABAB5);
+}

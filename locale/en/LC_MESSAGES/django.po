@@ -654,6 +654,9 @@ msgstr "Your rights"
 msgid "Vlastnosti"
 msgstr "Attributes"
 
+msgid "Vyberte studio"
+msgstr "Choose a studio"
+
 msgid "Volno"
 msgstr "Day off"
 

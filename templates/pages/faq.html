@@ -48,7 +48,23 @@
     <div class="faq-page__cta">
       <p class="sec__sub">{% trans "Nenašli jste odpověď? Kontaktujte nás nebo rovnou rezervujte termín." %}</p>
       <div class="cta-sec__actions" style="justify-content:center;display:flex;flex-wrap:wrap;gap:var(--sp-md)">
-        <a href="{% whatsapp_url placement='faq-cta' %}" class="btn btn--primary btn--lg" rel="noopener noreferrer">{% trans "Rezervovat masáž" %}</a>
+        {% booking_out_url_a placement='faq-cta' as wa_a_faq %}
+        {% booking_out_url_b placement='faq-cta' as wa_b_faq %}
+        <details class="studio-chooser studio-chooser--shimmer">
+          <summary class="btn btn--primary btn--lg studio-chooser__trigger shimmer"
+                   aria-label="{% trans 'Rezervovat masáž' %} — {% trans 'Vyberte studio' %}">{% trans "Rezervovat masáž" %}</summary>
+          <div class="studio-chooser__panel" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
+            <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
+            <a href="{{ wa_a_faq }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
+              <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
+              <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
+            </a>
+            <a href="{{ wa_b_faq }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
+              <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
+              <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
+            </a>
+          </div>
+        </details>
         <a href="{% url 'pages:contact' %}" class="btn btn--secondary btn--lg">{% trans "Kontakt" %}</a>
       </div>
     </div>
