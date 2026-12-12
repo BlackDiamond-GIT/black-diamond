@@ -18,8 +18,8 @@ def build_booking_out_url(
 ) -> str:
     """Return /booking/out/?placement=…&studio=opletalova|soukenicka for server-side click logging.
 
-    studio='opletalova' → Opletalova, studio='soukenicka' → Soukenická.
-    When studio is omitted, the view defaults to 'opletalova'.
+    studio='opletalova' → Opletalova (only active studio).
+    When studio is omitted or 'soukenicka', the view defaults to 'opletalova'.
     """
     params: dict[str, str] = {"placement": placement}
     if therapist_slug:

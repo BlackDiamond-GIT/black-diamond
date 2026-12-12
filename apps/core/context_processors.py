@@ -7,7 +7,6 @@ from .models import SiteSettings
 from .opening_hours import DEFAULT_HOURS, get_opening_hours_display
 from .phone_constants import (
     PHONE_A_DISPLAY, PHONE_A_TEL, PHONE_A_WA_URL, PHONE_A_LABEL,
-    PHONE_B_DISPLAY, PHONE_B_TEL, PHONE_B_WA_URL, PHONE_B_LABEL,
     STUDIO_PHONES,
 )
 from .pricing import CurrencySettings
@@ -40,17 +39,15 @@ def site_settings(request):
         'SITE_NAME': settings.SITE_NAME,
         'SITE_URL': settings.SITE_URL,
         # Phone values are ALWAYS the hardcoded constants — never from DB/hub.
-        # Studio A — Opletalova
+        # Studio A — Opletalova (the only studio since 2026-12-12)
+        'SITE_PHONE': PHONE_A_DISPLAY,
+        'SITE_PHONE_TEL': PHONE_A_TEL,
+        'SITE_PHONE_WA_URL': PHONE_A_WA_URL,
         'SITE_PHONE_A': PHONE_A_DISPLAY,
         'SITE_PHONE_A_TEL': PHONE_A_TEL,
         'SITE_PHONE_A_WA_URL': PHONE_A_WA_URL,
         'SITE_PHONE_A_LABEL': PHONE_A_LABEL,
-        # Studio B — Soukenická
-        'SITE_PHONE_B': PHONE_B_DISPLAY,
-        'SITE_PHONE_B_TEL': PHONE_B_TEL,
-        'SITE_PHONE_B_WA_URL': PHONE_B_WA_URL,
-        'SITE_PHONE_B_LABEL': PHONE_B_LABEL,
-        # Ordered list of both studios for template iteration
+        # Ordered list of studios for template iteration (single entry)
         'STUDIO_PHONES': STUDIO_PHONES,
         'SITE_EMAIL': settings.SITE_EMAIL,
         'PAGE_LANG': lang,
@@ -71,14 +68,13 @@ def site_settings(request):
             'SITE_ADDRESS_COUNTRY': 'CZ',
             'SITE_ADDRESS': site.address or site.full_address,
             # Phone values locked to constants — DB values deliberately ignored.
+            'SITE_PHONE': PHONE_A_DISPLAY,
+            'SITE_PHONE_TEL': PHONE_A_TEL,
+            'SITE_PHONE_WA_URL': PHONE_A_WA_URL,
             'SITE_PHONE_A': PHONE_A_DISPLAY,
             'SITE_PHONE_A_TEL': PHONE_A_TEL,
             'SITE_PHONE_A_WA_URL': PHONE_A_WA_URL,
             'SITE_PHONE_A_LABEL': PHONE_A_LABEL,
-            'SITE_PHONE_B': PHONE_B_DISPLAY,
-            'SITE_PHONE_B_TEL': PHONE_B_TEL,
-            'SITE_PHONE_B_WA_URL': PHONE_B_WA_URL,
-            'SITE_PHONE_B_LABEL': PHONE_B_LABEL,
             'STUDIO_PHONES': STUDIO_PHONES,
             'SITE_MAPS_URL': site.map_url or getattr(
                 settings,

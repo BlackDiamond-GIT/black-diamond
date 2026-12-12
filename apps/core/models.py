@@ -33,7 +33,7 @@ class SiteSettings(models.Model):
     )
     # rotation fields kept for DB schema compatibility; not used for public display (constants override)
     rotation_phone_1 = models.CharField(_('Rotating phone 1'), max_length=30, default='+420 797 669 633')
-    rotation_phone_2 = models.CharField(_('Rotating phone 2'), max_length=30, default='+420 778 622 334')
+    rotation_phone_2 = models.CharField(_('Rotating phone 2'), max_length=30, default='+420 797 669 633')
     rotation_phone_3 = models.CharField(_('Rotating phone 3'), max_length=30, default='+420 797 669 633')
     phone_rotation_hours = models.PositiveSmallIntegerField(
         _('Phone rotation interval (hours)'), default=2,
@@ -46,7 +46,7 @@ class SiteSettings(models.Model):
     map_url = models.URLField(_('Map URL (studio 1)'), max_length=500, blank=True)
     maps_embed_url = models.TextField(_('Google Maps embed URL (studio 1)'), blank=True)
     address_2 = models.CharField(_('Address (studio 2)'), max_length=200, blank=True)
-    location_phone_2 = models.CharField(_('Phone (studio 2 Soukenická)'), max_length=30, default='+420 778 622 334', blank=True)
+    location_phone_2 = models.CharField(_('Phone (studio 2 — retired)'), max_length=30, default='', blank=True)
     map_url_2 = models.URLField(_('Map URL (studio 2)'), max_length=500, blank=True)
     maps_embed_url_2 = models.TextField(_('Google Maps embed URL (studio 2)'), blank=True)
     hours = models.CharField(

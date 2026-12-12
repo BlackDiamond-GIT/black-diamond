@@ -111,23 +111,8 @@
 
       <div class="therapist-detail__cta-row">
         {% booking_out_url_a placement='therapist-detail-hero' as wa_a_th_hero %}
-        {% booking_out_url_b placement='therapist-detail-hero' as wa_b_th_hero %}
         {% blocktrans with name=therapist.name asvar th_cta_label %}Rezervovat u {{ name }}{% endblocktrans %}
-        <details class="studio-chooser studio-chooser--shimmer">
-          <summary class="btn btn--primary btn--lg studio-chooser__trigger shimmer"
-                   aria-label="{{ th_cta_label }} — {% trans 'Vyberte studio' %}">{{ th_cta_label }}</summary>
-          <div class="studio-chooser__panel" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
-            <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
-            <a href="{{ wa_a_th_hero }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-              <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
-              <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
-            </a>
-            <a href="{{ wa_b_th_hero }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-              <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
-              <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
-            </a>
-          </div>
-        </details>
+        <a href="{{ wa_a_th_hero }}" class="btn btn--primary btn--lg shimmer" rel="noopener noreferrer">{{ th_cta_label }}</a>
       </div>
     </div>
   </div>
@@ -229,22 +214,7 @@
 
   <div class="therapist-detail__sticky-cta">
     {% booking_out_url_a placement='therapist-detail-sticky' as wa_a_th_sticky %}
-    {% booking_out_url_b placement='therapist-detail-sticky' as wa_b_th_sticky %}
-    <details class="studio-chooser studio-chooser--shimmer">
-      <summary class="btn btn--primary btn--lg studio-chooser__trigger shimmer"
-               aria-label="{{ th_cta_label }} — {% trans 'Vyberte studio' %}">{{ th_cta_label }}</summary>
-      <div class="studio-chooser__panel studio-chooser__panel--up" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
-        <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
-        <a href="{{ wa_a_th_sticky }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-          <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
-          <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
-        </a>
-        <a href="{{ wa_b_th_sticky }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-          <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
-          <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
-        </a>
-      </div>
-    </details>
+    <a href="{{ wa_a_th_sticky }}" class="btn btn--primary btn--lg shimmer" rel="noopener noreferrer">{{ th_cta_label }}</a>
   </div>
 
 </article>
