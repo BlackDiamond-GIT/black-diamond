@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load i18n static bd_tags booking_tags %}
 {% block title %}{% trans "Kontakt — Masáž Nové Město" %} | {{ SITE_NAME }}{% endblock %}
-{% block meta_description %}{% trans "Kontaktujte Black Diamond Spa Praha. Adresa:" %} {{ SITE_ADDRESS }}. {{ SITE_PHONE_A_LABEL }} {{ SITE_PHONE_A }}, {{ SITE_PHONE_B_LABEL }} {{ SITE_PHONE_B }}. {% trans "Denně 9:00–5:00." %}{% endblock %}
+{% block meta_description %}{% trans "Kontaktujte Black Diamond Spa Praha. Adresa:" %} {{ SITE_ADDRESS }}. {{ SITE_PHONE_A }}. {% trans "Denně 9:00–5:00." %}{% endblock %}
 
 {% block content %}
 <section class="contact-page">
@@ -45,16 +45,7 @@
             <svg class="contact-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.14a16 16 0 006 6l1.5-1.5a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
             <div class="contact-item__body">
               <strong class="contact-item__label">{% trans "Telefon" %}</strong>
-              <ul class="phone-list">
-                <li class="phone-list__item">
-                  <span class="phone-list__label">{{ SITE_PHONE_A_LABEL }}</span>
-                  <a href="{{ SITE_PHONE_A_TEL }}" class="phone-list__link contact-item__link" itemprop="telephone">{{ SITE_PHONE_A }}</a>
-                </li>
-                <li class="phone-list__item">
-                  <span class="phone-list__label">{{ SITE_PHONE_B_LABEL }}</span>
-                  <a href="{{ SITE_PHONE_B_TEL }}" class="phone-list__link contact-item__link" itemprop="telephone">{{ SITE_PHONE_B }}</a>
-                </li>
-              </ul>
+              <a href="{{ SITE_PHONE_A_TEL }}" class="contact-item__link" itemprop="telephone">{{ SITE_PHONE_A }}</a>
             </div>
           </li>
 
@@ -77,22 +68,7 @@
 
         <div class="contact-card__actions">
           {% booking_out_url_a placement='contact-page' as wa_a_contact %}
-          {% booking_out_url_b placement='contact-page' as wa_b_contact %}
-          <details class="studio-chooser studio-chooser--shimmer" style="display:block">
-            <summary class="btn btn--primary btn--full studio-chooser__trigger shimmer"
-                     aria-label="{% trans 'Rezervovat přes WhatsApp' %} — {% trans 'Vyberte studio' %}">{% trans "Rezervovat přes WhatsApp" %}</summary>
-            <div class="studio-chooser__panel" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
-              <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
-              <a href="{{ wa_a_contact }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-                <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
-                <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
-              </a>
-              <a href="{{ wa_b_contact }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-                <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
-                <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
-              </a>
-            </div>
-          </details>
+          <a href="{{ wa_a_contact }}" class="btn btn--primary btn--full shimmer" rel="noopener noreferrer">{% trans "Rezervovat přes WhatsApp" %}</a>
         </div>
 
         <div class="contact-map">

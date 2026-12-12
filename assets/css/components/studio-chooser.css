@@ -1,6 +1,6 @@
 /* ─── Studio Chooser ──────────────────────────────────────────────────────────
-   A <details>-based dropdown that lets visitors pick Opletalova or Soukenická
-   before being sent to WhatsApp or a tel: link. Works without JavaScript.
+   A <details>-based dropdown that lets visitors pick a studio before being
+   sent to WhatsApp or a tel: link. Works without JavaScript.
    ──────────────────────────────────────────────────────────────────────────── */
 
 .studio-chooser {

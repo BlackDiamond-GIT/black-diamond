@@ -15,7 +15,7 @@
   "@type": "MassageParlor",
   "name": "Black Diamond Spa",
   "url": "{{ SITE_URL }}",
-  "telephone": ["{{ SITE_PHONE_A }}", "{{ SITE_PHONE_B }}"],
+  "telephone": "{{ SITE_PHONE_A }}",
   "email": "{{ SITE_EMAIL }}",
   "address": {
     "@type": "PostalAddress",
@@ -43,22 +43,7 @@
       <p class="hero2__sub">{{ home.hero_sub }}</p>
       <div class="hero2__actions">
         {% booking_out_url_a placement='hero' as wa_a_hero %}
-        {% booking_out_url_b placement='hero' as wa_b_hero %}
-        <details class="studio-chooser studio-chooser--shimmer">
-          <summary class="btn btn--primary btn--lg studio-chooser__trigger shimmer"
-                   aria-label="{{ home.hero_cta1 }} — {% trans 'Vyberte studio' %}">{{ home.hero_cta1 }}</summary>
-          <div class="studio-chooser__panel" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
-            <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
-            <a href="{{ wa_a_hero }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-              <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
-              <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
-            </a>
-            <a href="{{ wa_b_hero }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-              <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
-              <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
-            </a>
-          </div>
-        </details>
+        <a href="{{ wa_a_hero }}" class="btn btn--primary btn--lg shimmer" rel="noopener noreferrer">{{ home.hero_cta1 }}</a>
         <a href="{% url 'services:list' %}" class="btn btn--ghost btn--lg">{{ home.hero_cta2 }}</a>
       </div>
     </div>
@@ -159,22 +144,7 @@
       <p class="sec__sub cta-sec__sub">{{ home.cta_sub }}</p>
       <div class="cta-sec__actions">
         {% booking_out_url_a placement='cta-bottom' as wa_a_cta %}
-        {% booking_out_url_b placement='cta-bottom' as wa_b_cta %}
-        <details class="studio-chooser studio-chooser--shimmer">
-          <summary class="btn btn--primary btn--lg studio-chooser__trigger shimmer"
-                   aria-label="{{ home.cta_btn1 }} — {% trans 'Vyberte studio' %}">{{ home.cta_btn1 }}</summary>
-          <div class="studio-chooser__panel" role="listbox" aria-label="{% trans 'Vyberte studio' %}">
-            <p class="studio-chooser__heading" aria-hidden="true">{% trans "Vyberte studio" %}</p>
-            <a href="{{ wa_a_cta }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-              <span class="studio-chooser__label">{{ SITE_PHONE_A_LABEL }}</span>
-              <span class="studio-chooser__number">{{ SITE_PHONE_A }}</span>
-            </a>
-            <a href="{{ wa_b_cta }}" class="studio-chooser__option" rel="noopener noreferrer" role="option">
-              <span class="studio-chooser__label">{{ SITE_PHONE_B_LABEL }}</span>
-              <span class="studio-chooser__number">{{ SITE_PHONE_B }}</span>
-            </a>
-          </div>
-        </details>
+        <a href="{{ wa_a_cta }}" class="btn btn--primary btn--lg shimmer" rel="noopener noreferrer">{{ home.cta_btn1 }}</a>
         <a href="{% url 'pages:contact' %}" class="btn btn--ghost btn--lg">{{ home.cta_btn2 }}</a>
       </div>
     </div>

@@ -53,9 +53,13 @@ def _content_fields(Model):
 
 
 def upgrade_phones(apps, schema_editor):
-    # phone_constants and phone_scrub are plain Python (no model imports).
-    from apps.core.phone_constants import STUDIOS, FIRST_NATIONAL
+    # Frozen constants: this migration must not change behaviour when
+    # phone_constants.py is updated. The two-studio era values are fixed here.
     from apps.core.phone_scrub import rewrite_content, foreign_phones, scrub_phones
+
+    _FROZEN_STUDIOS = (("Opletalova", "797669633"), ("Soukenická", "778622334"))
+    STUDIOS = _FROZEN_STUDIOS
+    FIRST_NATIONAL = "797669633"
 
     allowed = {national for _label, national in STUDIOS}
     opl_label, opl_national = STUDIOS[0]

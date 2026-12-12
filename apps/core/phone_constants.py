@@ -1,14 +1,13 @@
 """Phone number constants — single source of truth for all contact numbers.
 
-Owner's decision 2026-12-08: exactly two numbers are allowed on this site.
-Hard-coded here; NEVER read from DB, env, admin, or hub API.
-The concept of a single MAIN number is removed.
+Owner's decision 2026-12-12: exactly ONE number is allowed on this site.
++420 797 669 633 (Opletalova). All previous numbers are retired and must not
+appear on the site. Hard-coded here; NEVER read from DB, env, admin, or hub API.
 """
 
-# (street label, nine national digits) — Opletalova first (owner's decision).
+# (street label, nine national digits) — single entry.
 STUDIOS = (
     ("Opletalova", "797669633"),
-    ("Soukenická", "778622334"),
 )
 
 # Nine-digit nationals of every allowed number.
@@ -40,7 +39,6 @@ def phone_wa_url(n: str) -> str:
 # ─── Named constants (backward-compat; built from STUDIOS, never re-typed) ───
 
 _OPL_LABEL, _OPL_NAT = STUDIOS[0]
-_SOU_LABEL, _SOU_NAT = STUDIOS[1]
 
 PHONE_A_LABEL = _OPL_LABEL
 PHONE_A_DISPLAY = phone_display(_OPL_NAT)
@@ -48,15 +46,9 @@ PHONE_A_TEL = phone_tel(_OPL_NAT)
 PHONE_A_WA_DIGITS = phone_wa(_OPL_NAT)
 PHONE_A_WA_URL = phone_wa_url(_OPL_NAT)
 
-PHONE_B_LABEL = _SOU_LABEL
-PHONE_B_DISPLAY = phone_display(_SOU_NAT)
-PHONE_B_TEL = phone_tel(_SOU_NAT)
-PHONE_B_WA_DIGITS = phone_wa(_SOU_NAT)
-PHONE_B_WA_URL = phone_wa_url(_SOU_NAT)
-
 # ─── Convenience structures for templates ────────────────────────────────────
 
-# Ordered list: Opletalova first, Soukenická second (owner's decision).
+# Single-entry list for template iteration.
 STUDIO_PHONES = [
     {
         'label': label,
@@ -71,13 +63,12 @@ STUDIO_PHONES = [
 
 # ─── Guard constants ──────────────────────────────────────────────────────────
 
-# Whitelist — ONLY these two are allowed anywhere on site.
-# Use ALLOWED_NATIONALS (nine digits) for phone_scrub; ALLOWED_NUMBERS (with 420
-# prefix) is kept for the legacy file scanner in guard tests.
+# Whitelist — ONLY the Opletalova number is allowed anywhere on site.
 ALLOWED_NUMBERS = frozenset(phone_wa(n) for n in ALLOWED_NATIONALS)
 
-# The old MAIN numbers are explicitly forbidden.
+# All old and retired numbers are explicitly forbidden — must never appear on site.
 FORBIDDEN_NUMBERS = frozenset({
     '420607365598',
     '420777060456',
+    '420778622334',
 })
