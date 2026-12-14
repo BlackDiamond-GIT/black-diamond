@@ -74,7 +74,7 @@ class PublicCompanyDetailsTests(TestCase):
             self.assertContains(response, '23481412')
             self.assertContains(response, 'Chvalská 718/10, Hloubětín, 198 00 Praha 9')
         self.assertContains(contact, 'Opletalova 1566/30')
-        self.assertContains(contact, '+420 797 669 633')
+        self.assertContains(contact, '+420 776 599 705')
         # 778 must NOT appear on the contact page
         self.assertNotContains(contact, '778 622 334')
         self.assertNotContains(contact, '778622334')
@@ -206,7 +206,7 @@ class PhoneLockdownGuardTests(TestCase):
     """Guard: fail if any forbidden or non-Opletalova phone number appears.
 
     Owner's decision 2026-12-12: exactly ONE number allowed anywhere on site:
-    +420 797 669 633 (Opletalova).
+    +420 776 599 705 (Opletalova).
     +420 778 622 334 (Soukenická), +420 607 365 598, +420 777 060 456 are FORBIDDEN.
     """
 
@@ -342,7 +342,20 @@ class PhoneScrubMiddlewareTests(TestCase):
         self.assertEqual(resp.status_code, 200)
         content = resp.content.decode()
         self.assertNotIn('778', content)
-        self.assertIn('797', content)
+        self.assertIn('776 599 705', content)
+        self.assertEqual(foreign_phones(content, ALLOWED_NATIONALS), set())
+
+    def test_old_opletalova_number_rewritten(self):
+        """The old Opletalova number (misused, retired 2026-12-14) is foreign in every notation."""
+        body = (
+            '<p><a href="tel:+420797669633">+420 797 669 633</a> '
+            '<a href="https://wa.me/420797669633">WA</a> 797-669-633</p>'
+        )
+        resp = self._make_response(body)
+        self.assertEqual(resp.status_code, 200)
+        content = resp.content.decode()
+        self.assertNotIn('797669633', content.replace(' ', '').replace('-', ''))
+        self.assertIn('776 599 705', content)
         self.assertEqual(foreign_phones(content, ALLOWED_NATIONALS), set())
 
     def test_non_phone_digit_runs_are_byte_identical(self):
@@ -389,3 +402,74 @@ class PhoneScrubMiddlewareTests(TestCase):
             self.assertIn('607', resp.content.decode())  # original returned
         finally:
             mw_module.scrub_phones = orig
+
+
+class NewOpletalovaNumberMigrationTests(TestCase):
+    """Migration core.0018: +420 797 669 633 becomes +420 776 599 705 (2026-12-14)."""
+
+    @staticmethod
+    def _mig():
+        from importlib import import_module
+        return import_module('apps.core.migrations.0018_cislo_776_599_705_data')
+
+    def test_swap_keeps_the_notation(self):
+        swap = self._mig()._swap
+        cases = {
+            '+420 797 669 633': '+420 776 599 705',
+            '+420797669633': '+420776599705',
+            '00420797669633': '00420776599705',
+            '797-669-633': '776-599-705',
+            '797.669.633': '776.599.705',
+            '+420&nbsp;797&nbsp;669&nbsp;633': '+420&nbsp;776&nbsp;599&nbsp;705',
+            '+420\u00a0797\u00a0669\u00a0633': '+420\u00a0776\u00a0599\u00a0705',
+            'tel:+420797669633': 'tel:+420776599705',
+            'https://wa.me/420797669633?text=x': 'https://wa.me/420776599705?text=x',
+            'https://api.whatsapp.com/send?phone=420797669633': (
+                'https://api.whatsapp.com/send?phone=420776599705'
+            ),
+        }
+        for old, new in cases.items():
+            self.assertEqual(swap(old), new, msg=old)
+            self.assertEqual(swap(new), new, msg=f'idempotent: {new}')
+
+    def test_swap_leaves_other_numbers_and_digit_runs(self):
+        swap = self._mig()._swap
+        for text in ('+420 607 365 598', '+420 778 622 334', 'v1797669633', '7976696331'):
+            self.assertEqual(swap(text), text, msg=text)
+
+    def test_data_is_swapped_and_customer_data_is_not(self):
+        from django.apps import apps as global_apps
+        from apps.branches.models import Branch
+        from apps.contact.models import ContactRequest
+        from apps.core.models import LegacyRedirect
+        from apps.faq.models import FAQ
+
+        site = SiteSettings.load()
+        SiteSettings.objects.filter(pk=site.pk).update(
+            phone_primary='+420 797 669 633', whatsapp_number='420797669633'
+        )
+        branch = Branch.objects.create(name='Test', address='Opletalova', phone='+420797669633')
+        faq = FAQ.objects.create(
+            question_cs='Kde?', answer_cs='<a href="tel:+420797669633">+420 797 669 633</a>'
+        )
+        redirect = LegacyRedirect.objects.create(
+            old_path='/stara-rezervace/', new_path='https://wa.me/420797669633'
+        )
+        request = ContactRequest.objects.create(
+            name='Host', email='host@example.com', phone='+420 797 669 633', message='797 669 633'
+        )
+
+        self._mig()._forward(global_apps, None)
+
+        site.refresh_from_db()
+        self.assertEqual(site.phone_primary, '+420 776 599 705')
+        self.assertEqual(site.whatsapp_number, '420776599705')
+        branch.refresh_from_db()
+        self.assertEqual(branch.phone, '+420776599705')
+        faq.refresh_from_db()
+        self.assertEqual(faq.answer_cs, '<a href="tel:+420776599705">+420 776 599 705</a>')
+        redirect.refresh_from_db()
+        self.assertEqual(redirect.new_path, 'https://wa.me/420776599705')
+        request.refresh_from_db()
+        self.assertEqual(request.phone, '+420 797 669 633')
+        self.assertEqual(request.message, '797 669 633')

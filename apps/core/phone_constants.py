@@ -1,13 +1,14 @@
 """Phone number constants — single source of truth for all contact numbers.
 
-Owner's decision 2026-12-12: exactly ONE number is allowed on this site.
-+420 797 669 633 (Opletalova). All previous numbers are retired and must not
-appear on the site. Hard-coded here; NEVER read from DB, env, admin, or hub API.
+Owner's decision 2026-12-12: exactly ONE number is allowed on this site, the
+Opletalova one. Since 2026-12-14 it is +420 776 599 705 (phone and WhatsApp);
+the old Opletalova number was misused. All previous numbers are retired and
+must not appear on the site. Hard-coded here; NEVER read from DB, env, admin, or hub API.
 """
 
 # (street label, nine national digits) — single entry.
 STUDIOS = (
-    ("Opletalova", "797669633"),
+    ("Opletalova", "776599705"),
 )
 
 # Nine-digit nationals of every allowed number.
@@ -17,22 +18,22 @@ FIRST_NATIONAL = STUDIOS[0][1]
 
 
 def phone_display(n: str) -> str:
-    """'+420 797 669 633' from '797669633'."""
+    """'+420 776 599 705' from '776599705'."""
     return f"+420 {n[:3]} {n[3:6]} {n[6:]}"
 
 
 def phone_tel(n: str) -> str:
-    """'tel:+420797669633' from '797669633'."""
+    """'tel:+420776599705' from '776599705'."""
     return f"tel:+420{n}"
 
 
 def phone_wa(n: str) -> str:
-    """'420797669633' from '797669633' (wa.me digit path)."""
+    """'420776599705' from '776599705' (wa.me digit path)."""
     return f"420{n}"
 
 
 def phone_wa_url(n: str) -> str:
-    """'https://wa.me/420797669633' from '797669633'."""
+    """'https://wa.me/420776599705' from '776599705'."""
     return f"https://wa.me/420{n}"
 
 
@@ -71,4 +72,5 @@ FORBIDDEN_NUMBERS = frozenset({
     '420607365598',
     '420777060456',
     '420778622334',
+    '420797669633',  # old Opletalova number, misused, retired 2026-12-14
 })
