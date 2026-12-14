@@ -23,18 +23,18 @@ class SiteSettings(models.Model):
     """Singleton model for site-wide settings editable in admin."""
 
     # phone_primary: Opletalova studio number (never read by context processor — constants used instead)
-    phone_primary = models.CharField(_('Primary phone'), max_length=30, default='+420 776 599 705')
+    phone_primary = models.CharField(_('Primary phone'), max_length=30, default='+420 797 669 633')
     phone_secondary = models.CharField(_('Secondary phone'), max_length=30, blank=True)
     whatsapp_number = models.CharField(
         _('WhatsApp number (no +, no spaces)'),
         max_length=20,
-        default='420776599705',
+        default='420797669633',
         help_text=_('Not used by website — constants in phone_constants.py govern all WA links.'),
     )
     # rotation fields kept for DB schema compatibility; not used for public display (constants override)
-    rotation_phone_1 = models.CharField(_('Rotating phone 1'), max_length=30, default='+420 776 599 705')
-    rotation_phone_2 = models.CharField(_('Rotating phone 2'), max_length=30, default='+420 776 599 705')
-    rotation_phone_3 = models.CharField(_('Rotating phone 3'), max_length=30, default='+420 776 599 705')
+    rotation_phone_1 = models.CharField(_('Rotating phone 1'), max_length=30, default='+420 797 669 633')
+    rotation_phone_2 = models.CharField(_('Rotating phone 2'), max_length=30, default='+420 797 669 633')
+    rotation_phone_3 = models.CharField(_('Rotating phone 3'), max_length=30, default='+420 797 669 633')
     phone_rotation_hours = models.PositiveSmallIntegerField(
         _('Phone rotation interval (hours)'), default=2,
     )
@@ -42,7 +42,7 @@ class SiteSettings(models.Model):
     address = models.CharField(
         _('Address (studio 1)'), max_length=200, default='Opletalova 1566/30, 110 00 Praha',
     )
-    location_phone_1 = models.CharField(_('Phone (studio 1 Opletalova)'), max_length=30, default='+420 776 599 705')
+    location_phone_1 = models.CharField(_('Phone (studio 1 Opletalova)'), max_length=30, default='+420 797 669 633')
     map_url = models.URLField(_('Map URL (studio 1)'), max_length=500, blank=True)
     maps_embed_url = models.TextField(_('Google Maps embed URL (studio 1)'), blank=True)
     address_2 = models.CharField(_('Address (studio 2)'), max_length=200, blank=True)
