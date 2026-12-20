@@ -37,8 +37,8 @@ __all__ = [
 def national_number(value: str | None) -> str:
     """Return the nine national digits of a Czech number in any notation, or ``""``.
 
-    ``+420 797 669 633``, ``00420797669633``, ``420797669633`` and
-    ``797 669 633`` all give ``797669633``.
+    ``+420 608 837 596``, ``00420608837596``, ``420608837596`` and
+    ``608 837 596`` all give ``608837596``.
     """
     digits = re.sub(r"\D", "", value or "")
     if len(digits) == 14 and digits.startswith("00420"):
@@ -52,7 +52,7 @@ def national_number(value: str | None) -> str:
 # entity a rich-text editor writes), dot or hyphen. Kept in the match so the
 # replacement keeps the notation of each occurrence.
 _SEP = r"(?:[   .\-]|&nbsp;|&#160;)"
-# Not the tail of a longer number ("1 234 567 890", "14.420797669633").
+# Not the tail of a longer number ("1 234 567 890", "14.420608837596").
 _NOT_AFTER_NUMBER = r"(?<!\d[   .,\-])(?<!\d&nbsp;)(?<!\d&#160;)"
 PHONE_RE = re.compile(
     # Cheap first test: only a digit or "+" can start a number.
@@ -149,8 +149,8 @@ def rewrite_content(text: str, *, studios: Sequence[tuple[str, str]]) -> str:
 
     * ``<a href="tel:…">…</a>`` or a WhatsApp link whose target is a foreign
       number becomes one link per studio, each followed by its street name:
-      ``<a href="tel:+420797669633">+420 797 669 633</a> (Opletalova)``.
-    * A bare foreign number in text becomes ``+420 797 669 633 (Opletalova)``.
+      ``<a href="tel:+420608837596">+420 608 837 596</a> (Opletalova)``.
+    * A bare foreign number in text becomes ``+420 608 837 596 (Opletalova)``.
     * A foreign number in any other link target falls back to the first studio.
 
     Idempotent: text that already names only the studios' numbers is returned

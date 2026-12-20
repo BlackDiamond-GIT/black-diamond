@@ -13,7 +13,7 @@ from apps.core.phone_scrub import (
     scrub_phones,
 )
 
-OPL = "797669633"
+OPL = "608837596"
 SOU = "778622334"
 ALLOWED = {OPL, SOU}
 STUDIOS = (("Opletalova", OPL), ("Soukenická", SOU))
@@ -27,10 +27,10 @@ def _scrub(text):
 class NationalNumberTests(TestCase):
     def test_national_number_cases(self):
         cases = [
-            ("+420 797 669 633", OPL),
-            ("00420797669633", OPL),
-            ("420797669633", OPL),
-            ("797 669 633", OPL),
+            ("+420 608 837 596", OPL),
+            ("00420608837596", OPL),
+            ("420608837596", OPL),
+            ("608 837 596", OPL),
             ("tel:+420778622334", SOU),
             ("", ""),
             (None, ""),
@@ -44,29 +44,29 @@ class NationalNumberTests(TestCase):
 class ForeignNumberReplacedInSameNotationTests(TestCase):
     def test_foreign_replaced_in_same_notation(self):
         cases = [
-            ("+420 607 365 598", "+420 797 669 633"),
-            ("+420607365598", "+420797669633"),
-            ("00420 607 365 598", "00420 797 669 633"),
-            ("607 365 598", "797 669 633"),
-            ("607.365.598", "797.669.633"),
-            ("607-365-598", "797-669-633"),
-            (f"+420{NBSP}607{NBSP}365{NBSP}598", f"+420{NBSP}797{NBSP}669{NBSP}633"),
-            ("+420&nbsp;607&nbsp;365&nbsp;598", "+420&nbsp;797&nbsp;669&nbsp;633"),
-            ("+420 777 060 456", "+420 797 669 633"),
-            ('href="tel:+420607365598"', 'href="tel:+420797669633"'),
-            ('href="tel:607365598"', 'href="tel:797669633"'),
-            ('href="tel:420607365598"', 'href="tel:420797669633"'),
+            ("+420 607 365 598", "+420 608 837 596"),
+            ("+420607365598", "+420608837596"),
+            ("00420 607 365 598", "00420 608 837 596"),
+            ("607 365 598", "608 837 596"),
+            ("607.365.598", "608.837.596"),
+            ("607-365-598", "608-837-596"),
+            (f"+420{NBSP}607{NBSP}365{NBSP}598", f"+420{NBSP}608{NBSP}837{NBSP}596"),
+            ("+420&nbsp;607&nbsp;365&nbsp;598", "+420&nbsp;608&nbsp;837&nbsp;596"),
+            ("+420 777 060 456", "+420 608 837 596"),
+            ('href="tel:+420607365598"', 'href="tel:+420608837596"'),
+            ('href="tel:607365598"', 'href="tel:608837596"'),
+            ('href="tel:420607365598"', 'href="tel:420608837596"'),
             (
                 'href="https://wa.me/420607365598?text=Dobr%C3%BD"',
-                'href="https://wa.me/420797669633?text=Dobr%C3%BD"',
+                'href="https://wa.me/420608837596?text=Dobr%C3%BD"',
             ),
             (
                 "https://api.whatsapp.com/send?phone=420607365598&text=a",
-                "https://api.whatsapp.com/send?phone=420797669633&text=a",
+                "https://api.whatsapp.com/send?phone=420608837596&text=a",
             ),
-            ('"telephone": "+420607365598"', '"telephone": "+420797669633"'),
-            ("Volejte +420 607 365 598.", "Volejte +420 797 669 633."),
-            ("(+420 607 365 598)", "(+420 797 669 633)"),
+            ('"telephone": "+420607365598"', '"telephone": "+420608837596"'),
+            ("Volejte +420 607 365 598.", "Volejte +420 608 837 596."),
+            ("(+420 607 365 598)", "(+420 608 837 596)"),
         ]
         for foreign, expected in cases:
             with self.subTest(foreign=foreign):
@@ -76,10 +76,10 @@ class ForeignNumberReplacedInSameNotationTests(TestCase):
 class AllowedNumbersKeptTests(TestCase):
     def test_allowed_numbers_are_kept(self):
         cases = [
-            "+420 797 669 633",
+            "+420 608 837 596",
             "+420 778 622 334",
             'href="tel:+420778622334"',
-            "https://wa.me/420797669633?text=x",
+            "https://wa.me/420608837596?text=x",
             "778 622 334",
         ]
         for text in cases:
@@ -132,7 +132,7 @@ class ScrubReportsReplacementsTests(TestCase):
 class ForeignPhonesListsOnlyForeignTests(TestCase):
     def test_foreign_phones_lists_only_foreign(self):
         html = (
-            '<a href="tel:+420797669633">+420 797 669 633</a> '
+            '<a href="tel:+420608837596">+420 608 837 596</a> '
             '<a href="https://wa.me/420607365598">WA</a>'
             " +420 777 060 456 v1712345678"
         )
@@ -146,7 +146,7 @@ class RewriteContentTests(TestCase):
         self.assertEqual(
             rewrite_content(src, studios=STUDIOS),
             (
-                '<p>Volejte <a href="tel:+420797669633" class="x">+420 797 669 633</a> (Opletalova) / '
+                '<p>Volejte <a href="tel:+420608837596" class="x">+420 608 837 596</a> (Opletalova) / '
                 '<a href="tel:+420778622334" class="x">+420 778 622 334</a> (Soukenická) kdykoli.</p>'
             ),
         )
@@ -156,7 +156,7 @@ class RewriteContentTests(TestCase):
         self.assertEqual(
             rewrite_content(src, studios=STUDIOS),
             (
-                '<a rel="noopener" href="https://wa.me/420797669633?text=Dobr%C3%BD%20den">WhatsApp</a> (Opletalova) / '
+                '<a rel="noopener" href="https://wa.me/420608837596?text=Dobr%C3%BD%20den">WhatsApp</a> (Opletalova) / '
                 '<a rel="noopener" href="https://wa.me/420778622334?text=Dobr%C3%BD%20den">WhatsApp</a> (Soukenická)'
             ),
         )
@@ -164,23 +164,23 @@ class RewriteContentTests(TestCase):
     def test_rewrite_bare_number_names_both_studios(self):
         self.assertEqual(
             rewrite_content("Rezervace na +420 607 365 598.", studios=STUDIOS),
-            "Rezervace na +420 797 669 633 (Opletalova) / +420 778 622 334 (Soukenická).",
+            "Rezervace na +420 608 837 596 (Opletalova) / +420 778 622 334 (Soukenická).",
         )
         self.assertEqual(
             rewrite_content("tel. 607 365 598", studios=STUDIOS),
-            "tel. 797 669 633 (Opletalova) / 778 622 334 (Soukenická)",
+            "tel. 608 837 596 (Opletalova) / 778 622 334 (Soukenická)",
         )
 
     def test_rewrite_respects_site_order(self):
         reverse = (("Soukenická", SOU), ("Opletalova", OPL))
         self.assertEqual(
             rewrite_content("+420 607 365 598", studios=reverse),
-            "+420 778 622 334 (Soukenická) / +420 797 669 633 (Opletalova)",
+            "+420 778 622 334 (Soukenická) / +420 608 837 596 (Opletalova)",
         )
 
     def test_rewrite_other_link_target_falls_back_to_first(self):
         src = '<area href="tel:+420607365598">'
-        self.assertEqual(rewrite_content(src, studios=STUDIOS), '<area href="tel:+420797669633">')
+        self.assertEqual(rewrite_content(src, studios=STUDIOS), '<area href="tel:+420608837596">')
 
     def test_rewrite_is_idempotent_and_leaves_clean_text_alone(self):
         src = (
@@ -190,7 +190,7 @@ class RewriteContentTests(TestCase):
         once = rewrite_content(src, studios=STUDIOS)
         self.assertEqual(foreign_phones(once, ALLOWED), set())
         self.assertIs(rewrite_content(once, studios=STUDIOS), once)
-        clean = '<a href="tel:+420797669633">+420 797 669 633</a> a v1712345678'
+        clean = '<a href="tel:+420608837596">+420 608 837 596</a> a v1712345678'
         self.assertIs(rewrite_content(clean, studios=STUDIOS), clean)
         self.assertEqual(rewrite_content("", studios=STUDIOS), "")
         self.assertIsNone(rewrite_content(None, studios=STUDIOS))
@@ -201,7 +201,7 @@ class RewriteContentTests(TestCase):
             rewrite_content(src, studios=STUDIOS),
             (
                 '<a href="tel:+420778622334">Soukenická</a> a jinak '
-                "+420 797 669 633 (Opletalova) / +420 778 622 334 (Soukenická)"
+                "+420 608 837 596 (Opletalova) / +420 778 622 334 (Soukenická)"
             ),
         )
 
@@ -210,8 +210,8 @@ class RewriteContentTests(TestCase):
         self.assertEqual(
             rewrite_content(src, studios=STUDIOS),
             (
-                '<a href="tel:+420797669633">A</a> (Opletalova) / <a href="tel:+420778622334">A</a> (Soukenická)'
+                '<a href="tel:+420608837596">A</a> (Opletalova) / <a href="tel:+420778622334">A</a> (Soukenická)'
                 " text "
-                '<a href="tel:+420797669633">B</a> (Opletalova) / <a href="tel:+420778622334">B</a> (Soukenická)'
+                '<a href="tel:+420608837596">B</a> (Opletalova) / <a href="tel:+420778622334">B</a> (Soukenická)'
             ),
         )
