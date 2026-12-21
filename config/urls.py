@@ -20,6 +20,7 @@ urlpatterns = [
     path('i18n/', include('django.conf.urls.i18n')),
     path('rosetta/', include('rosetta.urls')),
     path('api/contact/', include('apps.contact.urls')),
+    path('api/analytics/', include('apps.analytics.urls', namespace='analytics')),
     path('', RedirectView.as_view(url='/cs/', permanent=True)),
 ] + i18n_patterns(
     path('', include('apps.pages.urls', namespace='pages')),

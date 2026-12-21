@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'apps.faq',
     'apps.media_library',
     'apps.booking',
+    'apps.analytics',
     'apps.hub_client',
 ]
 
@@ -324,6 +325,11 @@ UNFOLD = {
                         'title': _('Booking clicks'),
                         'icon': 'analytics',
                         'link': reverse_lazy('admin:booking_bookingclick_changelist'),
+                    },
+                    {
+                        'title': _('Site Visits'),
+                        'icon': 'bar_chart',
+                        'link': reverse_lazy('admin:analytics_sitevisit_changelist'),
                     },
                     {
                         'title': _('WhatsApp Templates'),
